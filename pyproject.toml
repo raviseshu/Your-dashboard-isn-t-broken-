@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-contract-guard"
+version = "0.1.0"
+description = "Zero-config CSV data contracts: infer a schema from a clean file and quarantine drifted drops before they reach SQL or a BI dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "csv-contract-guard contributors" }]
+keywords = ["csv", "data-contract", "data-quality", "validation", "etl"]
+dependencies = [
+    "pandas>=2.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+parquet = ["pyarrow>=14.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+csv-contract-guard = "csv_contract_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,38 @@
+version: 1
+columns:
+  order_id:
+    dtype: int64
+    nullable: false
+    unique: true
+    range:
+      min: null
+      max: null
+    null_threshold: 0.0
+  customer_id:
+    dtype: object
+    nullable: false
+    unique: false
+    range:
+      min: null
+      max: null
+    null_threshold: 0.0
+  amount:
+    dtype: float64
+    nullable: false
+    unique: false
+    range:
+      min: 15.0
+      max: 780.0
+    null_threshold: 0.0
+  status:
+    dtype: object
+    nullable: false
+    unique: false
+    range:
+      min: null
+      max: null
+    null_threshold: 0.0
+global:
+  null_threshold: 0.0
+  duplicate_key_columns:
+  - order_id

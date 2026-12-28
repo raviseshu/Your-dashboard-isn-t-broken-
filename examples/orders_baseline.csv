@@ -1,0 +1,9 @@
+order_id,customer_id,amount,status
+1001,C-501,250.50,open
+1002,C-502,120.00,closed
+1003,C-501,89.99,open
+1004,C-503,310.00,closed
+1005,C-504,120.00,open
+1006,C-502,780.00,closed
+1007,C-505,15.00,open
+1008,C-501,640.25,closed
